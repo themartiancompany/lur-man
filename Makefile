@@ -81,7 +81,7 @@ gh-pages:
 	      "gh-pages" || \
 	true; \
 	make \
-	  build-man-html
+	  build-man-html; \
 	git \
 	  -C \
 	    "build" \
